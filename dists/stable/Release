@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 04 Dec 2026 15:28:24 +0000
+Description: Spanwire station
+Label: Spanwire
+Origin: Spanwire
+Suite: stable
+MD5Sum:
+ 75c42c15044909ecdb7a1ba84357f2eb              688 main/binary-amd64/Packages
+ 944884066f484d288c5d583378d2197f              470 main/binary-amd64/Packages.gz
+ 87b74325e909f219ae45c5499b67f2f1              688 main/binary-arm64/Packages
+ c6226ef654a6670d83fa754bc8c6219c              472 main/binary-arm64/Packages.gz
+SHA1:
+ 0efb7c0c04bf7dc3a4012f61b6a002c37210469b              688 main/binary-amd64/Packages
+ b9339ed6eb955f44fe7f2ae89ff3826cd0f96fb1              470 main/binary-amd64/Packages.gz
+ a89d3c64ba8b98f37d753c3106b88d01257b4b83              688 main/binary-arm64/Packages
+ 34b5ff3a76f887c370f6aac8b5226cbd934cc7bb              472 main/binary-arm64/Packages.gz
+SHA256:
+ 48750095c1e75a4ae4fd27864329c8b31b9ee44e61cf53f189df61ddd7fe9fe7              688 main/binary-amd64/Packages
+ aea42e44ea49dd602b885dce1b4da21efe6416cd9d427c86a8b13fe63a3c6418              470 main/binary-amd64/Packages.gz
+ 840967d7ea8314990654acb30cba88d2f0e65a57edb4ed46534209ebbfe94871              688 main/binary-arm64/Packages
+ da485f58e245589f71fb37bc6a470c07ddb3106b46fc61c989be33b3e19842e3              472 main/binary-arm64/Packages.gz
+SHA512:
+ 199d6ad5eef2b980d9dd25e79e67682bc379930bf25350e135620915f70bf91e1aa767c0f8db953c6222f0d832bcd56e9a8c3c0ead43170e469c64e4d3fe7627              688 main/binary-amd64/Packages
+ e3f984ce78aed4b8985bb4c22937a0d29f768e506da4a2c918e188fb888a9db210d342da3067f4aae5ab22447c7783314d79ee83f3a21acf73389dd183dc943f              470 main/binary-amd64/Packages.gz
+ c4d385b73d3a240c6d1d802c05fada6e89306030c0dd0909cae48a6e8f934dda47826c8ff7a81db4b794a7ef68389480fa4e0cdfd1cb8030a536480d6c6f12c3              688 main/binary-arm64/Packages
+ c7492344e49c3d4773af9beb883e22deb09ff4bb18e06fe7ee5fd964d23e68523e55b88495b86e318c0ab3505e3f2d4e772bfb99f20aa35dfafb0e5b3e0ea482              472 main/binary-arm64/Packages.gz
