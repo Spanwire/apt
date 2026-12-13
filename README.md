@@ -11,4 +11,6 @@ sudo apt update && sudo apt install spanwire-station
 
 Updates come with `apt upgrade`. The repository is signed with the key `8108FA2BA1FA1F5E8A56B646CD69B5C3BBBA2F57`.
 
+It keeps the last three versions; older ones are on the station's [GitHub releases](https://github.com/Spanwire/station/releases).
+
 The station release writes `dists/` and `pool/`; don't edit them by hand.
