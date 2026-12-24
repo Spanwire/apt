@@ -1,21 +1,5 @@
 Package: spanwire-station
 Architecture: arm64
-Version: 0.10.0
-Priority: optional
-Section: utils
-Maintainer: Spanwire <support@spanwire.app>
-Installed-Size: 7266
-Filename: pool/main/s/spanwire-station/spanwire-station_0.10.0_arm64.deb
-Size: 3055710
-MD5sum: 6c56f6dd1875cde8b11dc3aa602a8677
-SHA1: 6ca19c1101ace5bc0cd491a9ff88d255d57701cb
-SHA256: 2f6520c16391d88e2bfed6451857e1b645ebd2e13a87304e71012278cba299dc
-SHA512: 7514b85b848934a149d9bb0d69541219ad2ac240c8cd1a6ac1c8874cc791b2a6102b81256193f115629f0c2ef9af2a7a8128484e15abe56506ddae2f6c14a83d
-Homepage: https://github.com/Spanwire/station
-Description: Lets Spanwire start, wake, watch and stop the Claude Code sessions on this machine.
-
-Package: spanwire-station
-Architecture: arm64
 Version: 0.11.0
 Priority: optional
 Section: utils
@@ -43,6 +27,22 @@ MD5sum: 454171263e8ac9abe3d8f68aab062763
 SHA1: 186845a2f5f20b2f5529f1e023eccf61ab6a824d
 SHA256: 7b300373e91d1823f18b4dd194a1293e85ddf0eacd830be221469d0a987bc3bf
 SHA512: a6fb703be35d13d2adf0050cf679993020238198173862bf679535f91b1a8e8f80c6974643d0a5aca167420871322bef261d453a19dd85941a3ecc39de3a1d1e
+Homepage: https://github.com/Spanwire/station
+Description: Lets Spanwire start, wake, watch and stop the Claude Code sessions on this machine.
+
+Package: spanwire-station
+Architecture: arm64
+Version: 0.13.0
+Priority: optional
+Section: utils
+Maintainer: Spanwire <support@spanwire.app>
+Installed-Size: 7970
+Filename: pool/main/s/spanwire-station/spanwire-station_0.13.0_arm64.deb
+Size: 3343278
+MD5sum: f9bd88b6f0f161398d34caa210da5cf1
+SHA1: 0134625833a8667bfe19ffe5e8e979ce9eaa45cc
+SHA256: ab6e06a1ead466d8cf905392a792f094aed47058e6286c68107d3b0a9ca3dfdd
+SHA512: 7e69049ebb0f0101d78b6b6848168f38cccc7331c2b58443bd64f9c4b5fbf1238108d8642ca3c35004c77ba288ea998de5a876ea8824d25e94ea502ab4e49c05
 Homepage: https://github.com/Spanwire/station
 Description: Lets Spanwire start, wake, watch and stop the Claude Code sessions on this machine.
 
