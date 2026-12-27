@@ -4,39 +4,39 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Sun, 27 Dec 2026 01:01:44 +0000
+Date: Sun, 27 Dec 2026 02:48:19 +0000
 Description: Spanwire station
 Label: Spanwire
 Origin: Spanwire
 Suite: stable
 MD5Sum:
- 978ce0f7b0770dadeca511926ec593a6             2394 Release
- d39813922a1d5a3580b2416d26693e3e             2070 main/binary-amd64/Packages
- 5ded38edfa5fab7f2610204c663a3d1b              846 main/binary-amd64/Packages.gz
- a4c6ea2a109a95bdac7fb201384e72db             2070 main/binary-arm64/Packages
- 7cafd9ccdf8596e23e9d5b8030d0f189              850 main/binary-arm64/Packages.gz
+ d637a0145c3a33bcd422170b35550c18             2394 Release
+ 385537bdba800f5c66ae6abb29b53389             2070 main/binary-amd64/Packages
+ 8a18ccb917ad3a2a129c4f1775cc8749              848 main/binary-amd64/Packages.gz
+ 556e630dc3249a38214c5aab16aa9c34             2070 main/binary-arm64/Packages
+ ded092cb98259203df1bb8bca1fa42a7              853 main/binary-arm64/Packages.gz
 SHA1:
- e8841d51d5eae7ad039beba03d803d72a5112343             2394 Release
- e030cc8df3dc9357f642cd543536e9a644d758f1             2070 main/binary-amd64/Packages
- 1e518768e382731f33433689b66103acbab3a852              846 main/binary-amd64/Packages.gz
- b5b9ffb90405744501bea596263666be588d9b7d             2070 main/binary-arm64/Packages
- 2ee16a167be171e228f27f3896062c25b1cc3571              850 main/binary-arm64/Packages.gz
+ 54c74cd47b3fffd9d42f2df25d6142cfac4a0632             2394 Release
+ 45485607b7921d4a1581bd5638d0e0e93a69a4b3             2070 main/binary-amd64/Packages
+ 3966e8f7e2ce95f4aa155ffd9bf149e23e0bf356              848 main/binary-amd64/Packages.gz
+ aed2c1bd077f8f7d9f260643722f34ea4786d4ba             2070 main/binary-arm64/Packages
+ 818a1eb7fc443862aa438a99da51d9aa8b827101              853 main/binary-arm64/Packages.gz
 SHA256:
- 28f81da9d5bf8f46d03d5f6451e8d6f87c5a0fd59e81f3069c98a2f5644677ff             2394 Release
- a9bc4009afef9a2b9359218c7f8ce617d8eba107874a4cdd18903d9d5e357113             2070 main/binary-amd64/Packages
- a4773f7698bd20dc84594f650c25562e4cafabb1ada96f7c3d508b8077f74f74              846 main/binary-amd64/Packages.gz
- 9c9fef635cd3bfcc7b0befdb0833221178228ef7b28f4385d695fe05ae2473c1             2070 main/binary-arm64/Packages
- 237374c95321e4b6a5194a0265f0aaf5bc09b2170c76b564ea7e9875ec042dbc              850 main/binary-arm64/Packages.gz
+ 9be6896aae1262fbccc19835b6c2e50e28dc414e0dfccf57155343bf69499f16             2394 Release
+ 47ed295567a2dc6749f3f02e80aca63c65aa3d89583bb1a934238419c18f81a9             2070 main/binary-amd64/Packages
+ 9dea60705a179cf889c69a348f1f33cb0fb166bc878f467b11c320f61ee53d45              848 main/binary-amd64/Packages.gz
+ 8df6ce9ef447634aa5354c55c4ec1878c80c3c2559d1c82a4eb1a1e364f2620d             2070 main/binary-arm64/Packages
+ d5e535d0c3a1e86b587f40c2565a38078a8de5a996414ed4a675c293f999bc76              853 main/binary-arm64/Packages.gz
 SHA512:
- 60a42683ecdbdd1214d99c49436124eebb11fcf5320292802406d581374f30744fcede18dd448c3aa208483b6dd274e240c67dcfed16451af7cd291dcb0fc971             2394 Release
- 55df79a60ed2ea0f4f1916667209fcd315247357f3e525bc7913ff56bfb637d82197298c61ad6f05b04a56d9b05c8d8a8706d337d44c5dacf816dc9f4ab99482             2070 main/binary-amd64/Packages
- 0a14ea6df57476b16bdbffea23c6f42c27c3ad4b755f67028fb1fb77e23aeac659f9263086e0d1e7a845db99b2d65752ef88841db122daa876e47dd5e31e85b9              846 main/binary-amd64/Packages.gz
- ee7380c433b620fb1490709b002e6b61f59613b1923910e9b1965cfa2d7046d928454f646dc1acd4213539642972e7ecaf151f8a0756fd99bcd68598f3ae064f             2070 main/binary-arm64/Packages
- aa49af62f65b360e73f49b34e241db247225c21d7b3ef1fa13997fe4b9dc3d1b9fd42f2f0fb6624c6057b3ce966e7b14b302821995692136e4b384488c27438a              850 main/binary-arm64/Packages.gz
+ 8a47cfb3ed1255dc6954e8e067be2e878a49bca162883228990176a63a441ea89f220bada8fa416d9b73b0393e60aaa6fd37e98dfe48290e96f6f6fd669b4e89             2394 Release
+ 25430eb9fb06c919f0940e7ba6d014953f2425537f30e8cfd0a89ec36ddada1d8d716a6a798eabf942e4b7ac001071299912b739d3f99a4f7c359ef8d26433c0             2070 main/binary-amd64/Packages
+ 25b8474251e78623925d056b1bebcda2f4aa3b4c1aa53b57ed8cd5259be0dcbaaf2c1f54018762f4da05b5ad1970c0562930638df47a7f6f5a0e5a53a40c50d2              848 main/binary-amd64/Packages.gz
+ d2f9e1f47ed5dc0208f98552b1c55d8e27b21efc127b026a04451ae1987b94633181121bd71959d40315f6b76be5b16d291b8cee85001e4c50164848d8446447             2070 main/binary-arm64/Packages
+ f452fe3a9c10479c679364a7a3982add8cab63998aab273b5c5b8b2e00dfd956f11cc382827fc47c8f6f49cbe04a17fc177abe7dc9dfd182cfb0fd9ce9b7a963              853 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSBCPorofofXopWtkbNabXDu7ovVwUCazBjeAAKCRDNabXDu7ov
-V3pQAP9jU3CqiuY3tpetkCntdeBxAwPx1PF9j3TEgwFJRU3T/QD/X9guIHh/IZqW
-BGXYdaFmP73awuF2QnVaWFIQeenVuw4=
-=gesQ
+iHUEARYKAB0WIQSBCPorofofXopWtkbNabXDu7ovVwUCazB8cwAKCRDNabXDu7ov
+V88vAQDD/Rb5SQjZnF13810WrDU3a4km2A61XEJDwqEZAmPjFwEAyaTlA/bQY0Yw
+pJXk9BfRElhhpa1l0RsFZfJ5EedcQA8=
+=rTxE
 -----END PGP SIGNATURE-----
